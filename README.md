@@ -15,6 +15,10 @@ Both use the same script. Copy one folder into your agent's skills folder (for e
 
 两版用同一个脚本。把其中一个文件夹放进你那个 AI 的技能目录即可。需要 Python 3.8 以上，不用装别的东西。
 
+DeepSeek Harness users can also install the full edition as a plugin: [dsh-dead-end-check](https://github.com/40n14/dsh-dead-end-check).
+
+DeepSeek Harness 用户也可以把完整版当插件装：[dsh-dead-end-check](https://github.com/40n14/dsh-dead-end-check)。
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE).

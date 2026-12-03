@@ -23,7 +23,7 @@ Every step runs the same script, `scripts/deadend.py` in this skill's folder. Yo
 python "<folder of this skill>/scripts/deadend.py" probe
 ```
 
-Use `py` instead of `python` on Windows, or `python3` on Linux and macOS, if `python` is missing. From then on the script prints the exact next command, ready to copy. You never need to build one yourself: where these files name a command such as `count` or `back`, it is the same line with that word after the script's path.
+On Windows use `py`: a bare `python` there is often a store placeholder that prints nothing and exits. On Linux and macOS use `python3` if `python` is missing. From then on the script prints the exact next command, ready to copy. You never need to build one yourself: where these files name a command such as `count` or `back`, it is the same line with that word after the script's path.
 
 The script keeps its state (the practice-round result, the answers, the report) in `~/.dead-end-check`. If whoever set you up moved it with the environment variable `DEAD_END_CHECK_HOME`, that variable has to be set for every command; the commands the script prints do not carry it.
 
@@ -38,7 +38,7 @@ The script keeps its state (the practice-round result, the answers, the report) 
 
 ## Steps
 
-1. Do the practice round: run the `probe` command above and answer what the script asks until `grade` prints the result. It takes about two minutes and reads only a made-up case. There are three possible results:
+1. Do the practice round: run the `probe` command above and answer what the script asks until `grade` prints the result. Answer both parts: after part 1 the script offers to stop early, but stopping there caps the check at `patterns`. It takes about two minutes and reads only a made-up case. There are three possible results:
    - **passed**: your judgement is used, as deep as the owner asks.
    - **passed for facts and patterns only**: you collect the facts and answer the six pattern questions. You do not work out ways forward and you do not recommend.
    - **not passed**: you collect the four facts with quotes. The rest is left to the owner. That is still a useful report.

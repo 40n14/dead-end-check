@@ -130,7 +130,7 @@ The script writes only inside its state folder. For records and quote files, it 
 
 ## Limits
 
-- The current practice round (question set 3) has not been measured on any model yet. On earlier sets, two cloud models scored full marks and one local model (a 9B) was held to the four facts. Details in [reference/calibration.md](reference/calibration.md).
+- The current practice round (question set 3) has been measured once, on DeepSeek flash: full marks. On earlier sets, two cloud models scored full marks and one local model (a 9B) was held to the four facts. Details in [reference/calibration.md](reference/calibration.md).
 - In API mode a record longer than about 3000 tokens is shown to the model with its middle left out. The report labels the round count as covering only the part shown. The short message points to the full report if lines were left out or a question had no usable answer.
 - A quote that exists proves the words are in the file. It does not prove the conclusion drawn from them. The owner still reads the report.
 - The check needs a record to judge whether work is stuck. A report made before all steps are answered is marked unfinished.

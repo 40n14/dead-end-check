@@ -38,7 +38,13 @@ The first local model measured passed the earlier round, which had no question a
 
 "Agent" means the model ran the script's commands itself, in a fresh session with no memory of earlier runs. "API" means the script asked the model over an OpenAI-style API. All scores were read from what the script stored, not from the model's own account.
 
-**Current questions (version 3, 8 + 3):** Real-model measurements are pending.
+**Current questions (version 3, 8 + 3):**
+
+| Model | How run | Runs | Part 1 | Part 2 | Result | Date |
+|---|---|---|---|---|---|---|
+| DeepSeek flash, thinking set to high | agent (DeepSeek Harness, headless, skill loaded from the DSH plugin) | 1 | 8 / 8 | 3 / 3 | passed | 2026-12-02 |
+
+No command was refused, and the model did not read the script's source. It first tried a bare `python`, which on that Windows machine is a store placeholder that prints nothing; `SKILL.md` now says to use `py` on Windows.
 
 **Earlier questions (version 2, 8 + 3):**
 
